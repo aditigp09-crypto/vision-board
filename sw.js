@@ -1,5 +1,5 @@
-/* Offline support: serve the app from cache, refresh the cache in the background. */
-const CACHE = 'vision2027-v4';
+﻿/* Offline support: serve the app from cache, refresh the cache in the background. */
+const CACHE = 'vision2027-v5';
 const FILES = ['./', 'index.html', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'icon-maskable-512.png', 'apple-touch-icon.png'];
 
 self.addEventListener('install', e => {
